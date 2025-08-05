@@ -1,10 +1,10 @@
-
+import EntryForm from "./EntryForm"
 
 function App() {
 
   return (
     <>
-      <p>Wow that's amazing</p>
+      <EntryForm />
     </>
   )
 }
